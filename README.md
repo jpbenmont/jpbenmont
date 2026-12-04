@@ -12,7 +12,7 @@ Co-Founder @ [Sevorse Technologies](https://sevorse.com) · Bengaluru, India · 
 
 ### What I Build
 
-Practical **demand forecasting, inventory planning, and import-export compliance systems** for **FMCG distributors, agro-commodity traders, and maritime cold-chain operations**. Every flagship repository below runs on **real public datasets**, clean SQLite/FastAPI backends, ERP-structured SAP exports, and passing automated test suites.
+Practical **demand forecasting, inventory planning, and import-export compliance systems** for **FMCG distributors, agro-commodity traders, and maritime cold-chain operations**. At [Sevorse Technologies](https://sevorse.com), co-built **Sparkle AI** (visual-generation SaaS for businesses & individuals, reaching **1,000+ signups with paying users**). Every flagship repository below runs on **real public datasets**, clean SQLite/FastAPI backends, ERP-structured SAP exports, and passing automated test suites.
 
 ---
 
