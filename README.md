@@ -6,7 +6,7 @@ Co-Founder @ [Sevorse Technologies](https://sevorse.com) · Bengaluru, India · 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-beaconbix-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/beaconbix)
 [![Website](https://img.shields.io/badge/Sevorse-sevorse.com-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://sevorse.com)
 [![Email](https://img.shields.io/badge/Email-jpbenmont%40gmail.com-047857?style=flat-square&logo=gmail&logoColor=white)](mailto:jpbenmont@gmail.com)
-[![Availability](https://img.shields.io/badge/Relocation-UAE%20%7C%20Qatar%20%7C%20Oman%20%7C%20Saudi%20%7C%20Bahrain-0F4C81?style=flat-square)](mailto:jpbenmont@gmail.com)
+[![Availability](https://img.shields.io/badge/Relocation-UAE%20%7C%20GCC%20%7C%20Africa%20Expat%20%7C%20Global-0F4C81?style=flat-square)](mailto:jpbenmont@gmail.com)
 
 ---
 
@@ -40,5 +40,5 @@ Practical **demand forecasting, inventory planning, and import-export compliance
 ### Open To
 
 * **Target Roles:** Supply Chain Analyst · MIS & Power BI Analyst · Commercial & Trade Data Analyst · Import-Export Compliance Analyst · Logistics & Operations Analyst · Management Trainee
-* **Target Locations:** Immediate International Relocation — **UAE (Dubai / Abu Dhabi)**, **Qatar (Doha)**, **Oman (Muscat)**, **Saudi Arabia (Riyadh / Jeddah)** & **Bahrain**
+* **Target Locations:** Immediate International Relocation — **UAE & GCC (Dubai, Abu Dhabi, Doha, Muscat, Riyadh)** and **Africa Full-Expat (Angola, Nigeria, Kenya, Tanzania, Uganda)**
 * **Contact:** [jpbenmont@gmail.com](mailto:jpbenmont@gmail.com) · [linkedin.com/in/beaconbix](https://linkedin.com/in/beaconbix)
