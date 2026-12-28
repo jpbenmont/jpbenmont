@@ -12,8 +12,8 @@ B.E. Computer Science & Design (2025, VTU · **CGPA 7.8/10**) · Co-Founder @ [S
 
 ### Experience & Internships
 
-* **Sevorse Pvt. Ltd.** — *Applied AI & Software Engineer* *(R&D Oct 2024 – Present · Full-Time July 2025)*  
-  Co-built and operate **[Sparkle AI](https://sparkle.sevorse.com)** (AI design/marketing visual platform hosted on Hostinger; **1,000+ signups with paying users**), covering REST APIs, relational SQL analytics, defect tracking (GitHub Issues), SOPs, and secret management via environment configs and GitHub Push Protection.
+* **Sevorse Pvt. Ltd.** — *Applied AI & Software Engineer* *(Oct 2024 – Dec 2026 · Full-Time July 2025 – Dec 2026)*  
+  Co-built and operated **[Sparkle AI](https://sparkle.sevorse.com)** (AI design/marketing visual platform hosted on Hostinger; **1,000+ signups with paying users**), covering REST APIs, relational SQL analytics, defect tracking (GitHub Issues), SOPs, and secret management via environment configs and GitHub Push Protection.
 * **Rooman Technologies** — *Application Developer – Web & Mobile Intern* *(6 Months)*  
   Built and tested web/mobile modules from functional specs, REST API integrations, input validation, defect reporting, and sprint documentation.
 * **SmartInternz (AICTE & Salesforce)** — *Salesforce Administrator Virtual Intern* *(8 Weeks)*  
