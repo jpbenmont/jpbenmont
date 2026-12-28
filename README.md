@@ -1,7 +1,7 @@
 # Jayaprakash P
 
 **Software, AI/ML & QA Automation Engineer · Python, FastAPI, SQL, Azure & CI/CD**  
-B.E. Computer Science & Design (2025, VTU · **CGPA 7.8/10**) · Co-Founder @ [Sevorse Technologies Pvt. Ltd.](https://sevorse.com) · Bengaluru, India
+B.E. Computer Science & Design (2025, VTU · **CGPA 7.8/10**) · Co-Founder @ [Sevorse Pvt. Ltd.](https://sevorse.com) · Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-beaconbix-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/beaconbix)
 [![Sevorse](https://img.shields.io/badge/Sevorse-sevorse.com-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://sevorse.com)
@@ -12,7 +12,7 @@ B.E. Computer Science & Design (2025, VTU · **CGPA 7.8/10**) · Co-Founder @ [S
 
 ### Experience & Internships
 
-* **Sevorse Technologies Pvt. Ltd.** — *Co-Founder & Software Developer* *(Bootstrapped · R&D Oct 2024 – Present · Full-Time July 2025 · Inc. Dec 25, 2025)*  
+* **Sevorse Pvt. Ltd.** — *Applied AI & Software Engineer* *(R&D Oct 2024 – Present · Full-Time July 2025)*  
   Co-built and operate **[Sparkle AI](https://sparkle.sevorse.com)** (AI design/marketing visual platform hosted on Hostinger; **1,000+ signups with paying users**), covering REST APIs, relational SQL analytics, defect tracking (GitHub Issues), SOPs, and repository secret hygiene (**0 leaked credentials** via GitHub Push Protection).
 * **Rooman Technologies** — *Application Developer – Web & Mobile Intern* *(6 Months)*  
   Built and tested web/mobile modules from functional specs, REST API integrations, input validation, defect reporting, and sprint documentation.
